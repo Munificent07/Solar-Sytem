@@ -1,0 +1,65 @@
+*{
+    background-image: url('./image/imgi_11_Background.jpg');
+    padding: 0px;
+    margin: 0px;
+}
+.sun{
+    position: relative;
+    top: 140px;
+    left: -350px;
+}
+.venus{
+    position:absolute;
+    width:90px;
+    top: 370px;
+    left:320px;
+}
+.mercury{
+    position:absolute;
+    width:70px;
+    top: 375px;
+    left: 200px;
+}
+.earth{
+    position:absolute;
+    width:100px;
+    top: 370px;
+    left: 450px;
+}
+.mars{
+    position:absolute;
+    width: 70px;
+    top:390px;
+    left: 590PX;
+}
+.jupiter{
+    position:absolute;
+    
+    width:220px;
+    top: 320px;
+    left:695px;
+}
+.saturn{
+    position:absolute;
+    width:200px;
+    top: 340px;
+    left: 900px;
+}
+.uranus{
+    position:absolute;
+    width:200px;
+    top: 390px;
+    left:1075px ;
+}
+.neptune{
+    position:absolute;
+    width:130px;
+    top: 370px;
+    left: 1250px;
+}
+.pluto{
+    position:absolute;
+    width:60px;
+    top:410px;
+    left: 1400px;
+}
